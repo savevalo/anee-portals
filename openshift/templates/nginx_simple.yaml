@@ -44,6 +44,9 @@ objects:
     to:
       kind: Service
       name: "${NAME}"
+    tls:
+      termination: edge
+      insecureEdgeTerminationPolicy: Redirect
 # - kind: ImageStream
 #   apiVersion: image.openshift.io/v1
 #   metadata:
@@ -125,7 +128,7 @@ objects:
         #     emptyDir: {}
         containers:
         - name: nginx
-          image: "image-registry.openshift-image-registry.svc:5000/anee-lexical-networks/nginx-anee:latest"
+          image: "image-registry.openshift-image-registry.svc:5000/call-lexical-networks/nginx-anee:latest"
           # volumeMounts:
           #   - name: nginx-html
           #     mountPath: /usr/share/nginx/html

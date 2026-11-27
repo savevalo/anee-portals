@@ -8,7 +8,7 @@ COPY * ./
 
 # fetch-and-install.sh fetches the portal data and links it to the base site.
 RUN \
-    git clone https://github.com/Traubert/anee-lexical-portal; \
+    git clone https://github.com/savevalo/anee-lexical-portal; \
     mkdir -p /usr/share/nginx/html/resources; \
     mkdir -p /usr/share/nginx/html/portals; \
     mv anee-lexical-portal/gexf-js-base /usr/share/nginx/html/resources/gexf-js-base; \
