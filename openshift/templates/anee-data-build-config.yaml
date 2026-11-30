@@ -10,9 +10,10 @@ metadata:
 spec:
   source:
     type: Git
-    git: https://github.com/savevalo/anee-portals
-    ref: main
-  contextDir: docker  
+    git:
+      uri: https://github.com/savevalo/anee-portals
+      ref: main
+    contextDir: docker  
   strategy:
     type: Docker
     dockerStrategy:
