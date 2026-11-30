@@ -9,12 +9,21 @@ metadata:
   name: anee-data-build
 spec:
   source:
-    type: Binary
+    type: Git
+    git: https://github.com/savevalo/anee-portals
+    ref: main
+  contextDir: docker  
   strategy:
     type: Docker
     dockerStrategy:
       dockerfilePath: Dockerfile
+      noCache: true
   output:
     to:
       kind: ImageStreamTag
       name: nginx-anee:latest
+  triggers:
+  - type: GitHub
+    github:
+      secretReference:
+        name: call-webhook-secret
