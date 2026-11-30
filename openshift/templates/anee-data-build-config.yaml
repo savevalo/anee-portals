@@ -28,3 +28,7 @@ spec:
     github:
       secretReference:
         name: call-webhook-secret
+  - type: Generic
+    generic:
+      secretReference:
+        name: call-webhook-secret
